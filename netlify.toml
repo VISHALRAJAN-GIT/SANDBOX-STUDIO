@@ -2,6 +2,13 @@
   command = "pnpm run build:static"
   publish = "dist/public"
 
+# The app's missing-route handler navigates to /404; send that route to the journal instead.
+[[redirects]]
+  from = "/404"
+  to = "/journal"
+  status = 301
+  force = true
+
 # Permanently move the old blog index to the redesigned journal.
 [[redirects]]
   from = "/blog.html"
@@ -21,7 +28,7 @@
   status = 301
   force = true
 
-# Preserve the old article URLs and transfer visitors/search signals to matching journal posts.
+# Send legacy article URLs to the journal index requested by the site owner.
 [[redirects]]
   from = "/blog/custom-web-development-vs-template-builders/"
   to = "/journal"
