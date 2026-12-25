@@ -1,0 +1,9 @@
+[build]
+  command = "pnpm run build:static"
+  publish = "dist/public"
+
+# Client-side routes are handled by Wouter; serve the SPA entry for direct visits.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
