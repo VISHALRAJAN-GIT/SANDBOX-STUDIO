@@ -2,7 +2,99 @@
   command = "pnpm run build:static"
   publish = "dist/public"
 
-# Client-side routes are handled by Wouter; serve the SPA entry for direct visits.
+# Permanently move the old blog index to the redesigned journal.
+[[redirects]]
+  from = "/blog.html"
+  to = "/journal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog"
+  to = "/journal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/"
+  to = "/journal"
+  status = 301
+  force = true
+
+# Preserve the old article URLs and transfer visitors/search signals to matching journal posts.
+[[redirects]]
+  from = "/blog/custom-web-development-vs-template-builders/"
+  to = "/journal/custom-web-development-vs-template-builders"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/custom-web-development-vs-template-builders"
+  to = "/journal/custom-web-development-vs-template-builders"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/complete-guide-to-core-web-vitals-chennai/"
+  to = "/journal/complete-guide-to-core-web-vitals-chennai"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/complete-guide-to-core-web-vitals-chennai"
+  to = "/journal/complete-guide-to-core-web-vitals-chennai"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/top-5-business-processes-to-automate/"
+  to = "/journal/top-5-business-processes-to-automate"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/top-5-business-processes-to-automate"
+  to = "/journal/top-5-business-processes-to-automate"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/custom-crm-integrations-save-hours/"
+  to = "/journal/custom-crm-integrations-save-hours"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/custom-crm-integrations-save-hours"
+  to = "/journal/custom-crm-integrations-save-hours"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/local-seo-checklist-chennai-google-maps/"
+  to = "/journal/local-seo-checklist-chennai-google-maps"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/local-seo-checklist-chennai-google-maps"
+  to = "/journal/local-seo-checklist-chennai-google-maps"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/roi-technical-seo-vs-paid-advertising/"
+  to = "/journal/roi-technical-seo-vs-paid-advertising"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/roi-technical-seo-vs-paid-advertising"
+  to = "/journal/roi-technical-seo-vs-paid-advertising"
+  status = 301
+  force = true
+
+# Client-side routes are handled by Wouter; serve the SPA entry for other direct visits.
 [[redirects]]
   from = "/*"
   to = "/index.html"
