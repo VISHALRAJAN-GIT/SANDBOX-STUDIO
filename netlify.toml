@@ -24,73 +24,73 @@
 # Preserve the old article URLs and transfer visitors/search signals to matching journal posts.
 [[redirects]]
   from = "/blog/custom-web-development-vs-template-builders/"
-  to = "/journal/custom-web-development-vs-template-builders"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/custom-web-development-vs-template-builders"
-  to = "/journal/custom-web-development-vs-template-builders"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/complete-guide-to-core-web-vitals-chennai/"
-  to = "/journal/complete-guide-to-core-web-vitals-chennai"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/complete-guide-to-core-web-vitals-chennai"
-  to = "/journal/complete-guide-to-core-web-vitals-chennai"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/top-5-business-processes-to-automate/"
-  to = "/journal/top-5-business-processes-to-automate"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/top-5-business-processes-to-automate"
-  to = "/journal/top-5-business-processes-to-automate"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/custom-crm-integrations-save-hours/"
-  to = "/journal/custom-crm-integrations-save-hours"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/custom-crm-integrations-save-hours"
-  to = "/journal/custom-crm-integrations-save-hours"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/local-seo-checklist-chennai-google-maps/"
-  to = "/journal/local-seo-checklist-chennai-google-maps"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/local-seo-checklist-chennai-google-maps"
-  to = "/journal/local-seo-checklist-chennai-google-maps"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/roi-technical-seo-vs-paid-advertising/"
-  to = "/journal/roi-technical-seo-vs-paid-advertising"
+  to = "/journal"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/roi-technical-seo-vs-paid-advertising"
-  to = "/journal/roi-technical-seo-vs-paid-advertising"
+  to = "/journal"
   status = 301
   force = true
 
