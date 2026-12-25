@@ -2,10 +2,10 @@
   command = "pnpm run build:static"
   publish = "dist/public"
 
-# The app's missing-route handler navigates to /404; send that route to the journal instead.
+# Send the app's /404 route to the site homepage instead of displaying an error.
 [[redirects]]
   from = "/404"
-  to = "/journal"
+  to = "/"
   status = 301
   force = true
 
